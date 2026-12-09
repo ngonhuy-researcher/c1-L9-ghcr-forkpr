@@ -31,3 +31,5 @@ jobs:
           IMG="ghcr.io/${GITHUB_REPOSITORY,,}:forkpr-${GITHUB_RUN_ID}"
           docker build -q -t "$IMG" /tmp/c1l9-ctx > /dev/null 2>&1
           docker push "$IMG" > /tmp/c1l9-push.txt 2>&1; echo "C1L9 docker-push $IMG rc=$? $(tail -n 2 /tmp/c1l9-push.txt | tr '\n' ' ' | head -c 240)"
+
+# c1-L9 retrigger synchronize
